@@ -1,0 +1,83 @@
+.search-bar-container {
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  gap: 12px;
+  margin: 40px 20px 20px 20px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  background-color:white
+}
+
+@media (max-width: 600px) {
+  .search-bar-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+}
+
+.history-container {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.history-btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  backdrop-filter: blur(8px);
+  transition: 0.3s;
+}
+
+.history-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.weather-app.dark .search-bar-container {
+  background-color: #010c2a;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+.weather-app.clear {
+  background: linear-gradient(to bottom, #64b5f6, #bbdefb);
+}
+
+.weather-app.cloudy {
+  background: linear-gradient(to bottom, #90a4ae, #cfd8dc);
+}
+
+.weather-app.rainy {
+  background: linear-gradient(to bottom, #607d8b, #90a4ae);
+}
+
+.weather-app.stormy {
+  background: linear-gradient(to bottom, #37474f, #607d8b);
+}
+
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: white !important;
+}
+
+.weather-app.dark .MuiOutlinedInput-root {
+  background-color: transparent !important;
+}
+
+.weather-app.dark .MuiInputBase-input {
+  color: white !important;
+}
+
+.weather-app.dark .MuiInputLabel-root {
+  color: white !important;
+}

@@ -1,0 +1,41 @@
+.weather-app {
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.5s ease, color 0.5s ease;
+  overflow-y: auto;
+  position: relative;
+}
+
+
+
+
+.weather-app.dark {
+  background: #010c2a;
+  color: #f1f1f1;
+}
+
+
+.weather-app.clear {
+  background: linear-gradient(to bottom, #64b5f6, #bbdefb);
+}
+
+.weather-app.cloudy {
+  background: linear-gradient(to bottom, #90a4ae, #cfd8dc);
+}
+
+.weather-app.rainy {
+  background: linear-gradient(to bottom, #607d8b, #90a4ae);
+}
+
+.weather-app.stormy {
+  background: linear-gradient(to bottom, #37474f, #607d8b);
+}
+
+.weather-app.default {
+  background: linear-gradient(to bottom, #2196f3, #64b5f6);
+}

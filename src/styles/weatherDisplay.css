@@ -1,0 +1,78 @@
+.city-name {
+  font-weight: 600;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.main-temp-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.big-temp {
+  font-size: 100px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+@media (max-width: 600px) {
+  .big-temp {
+    font-size: 60px;
+  }
+}
+
+.min-max-temp {
+  margin-top: -10px;
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.scroll-container {
+  width: 100%;
+  max-width: 850px;
+  padding: 0 10px;
+}
+
+.history-container {
+  margin-top: 40px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.history-card {
+  width: 100px;
+  padding: 12px;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+
+  transition: 0.3s;
+}
+
+.history-card:hover {
+  transform: scale(1.08);
+  background: rgba(255,255,255,0.3);
+}
+
+.history-card img {
+  width: 40px;
+}
+
+.history-card p {
+  margin: 5px 0;
+  font-weight: 500;
+}
+
+.history-card span {
+  font-size: 14px;
+  opacity: 0.8;
+}
